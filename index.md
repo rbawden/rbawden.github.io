@@ -13,12 +13,15 @@ at the LIMSI laboratory (now LISN) and MT for low-resource languages in my post-
 
 🗣️This is how you pronounce my name: [ˈɹeɪtʃəl ˈbɔːdn̩]
 
+⚠ For internships, research visits and PhD opportunities, please visit [this page](https://rbawden.github.io/internships) for information.
+
 <hr>
 
 ### 🗞 News
 
-- ⚠️ N.B. I am not currently recruiting interns or accepting visiting students for 2027 as I will be on maternity leave
-- 🎓 10/25: Armel Zebaze successfully defended his PhD on Low-resource machine translation with large language models, supervised by Benoît Sagot and me.
+- 🎓 11/26: Nicolas Dahan successfully defended his PhD on Automatic Evaluation of the Machine Translation of Scientific Documents, supervised by François Yvon and me.
+- 🎓 11/26: Ziqian Peng successfully defended his PhD on Machine translation of whole documents: application to scientific texts, supervised by François Yvon and me.
+- 🎓 10/26: Armel Zebaze successfully defended his PhD on Low-resource machine translation with large language models, supervised by Benoît Sagot and me.
 - 📄 09/26: 5 papers accepted at WMT 2026:
   - [Contrastive ESA: Human Evaluation of Multiple Translations at Once](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.47.pdf). Zouhar et al.
   - [TermJudge: A Document-Level Metric Judging, Not Counting, Terminology in Machine Translation Evaluation](https://www2.statmt.org/wmt26/pdf/2026.wmt-1.6.pdf). Dahan et al.

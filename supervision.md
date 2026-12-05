@@ -11,10 +11,6 @@ subtitle:
 - **Malik Marmonier** (October 2026--present). PhD funded by PRAIRIE-PSAI. Meta-linguistic abilities of large language models. Co-supervised with Benoît Sagot.
 - **Eli Stafford** (September 2026--present). PhD funded by PRAIRIE-PSAI. Task-Specific and Linguistically Motivated Evaluation for Multilingual NLP. Co-supervised with Benoît Sagot.
 - **Oriane Nédey** (October 2024--present). PhD funded by the COLaF Inria DEFI. [Machine Translation for low-resource dialectal variants](https://theses.fr/s401679). Co-supervised with Benoît Sagot and Thibault Clérice.
-- **Nicolas Dahan** (October 2023--present). PhD funded by the MaTOS ANR
-project. [Evaluation of the machine translation of scientific documents](https://theses.fr/s387661). Co-supervised with François Yvon (CNRS).
-- **Ziqian Peng** (October 2023--present). PhD funded by the MaTOS ANR
-project (recruited at ISIR, CNRS). [Machine translation of scientific documents](https://theses.fr/s384380). Co-supervised with François Yvon (CNRS).
 
 
 -----
@@ -23,6 +19,10 @@ project (recruited at ISIR, CNRS). [Machine translation of scientific documents]
 
 ## PhD students
 
+- **Nicolas Dahan** (October 2023--November 2026). PhD funded by the MaTOS ANR
+project. [Evaluation of the machine translation of scientific documents](https://theses.fr/s387661). Co-supervised with François Yvon (CNRS).
+- **Ziqian Peng** (October 2023--November 2026). PhD funded by the MaTOS ANR
+project (recruited at ISIR, CNRS). [Machine translation of scientific documents](https://theses.fr/s384380). Co-supervised with François Yvon (CNRS).
 - [**Armel Zebaze**](https://armelrandy.github.io) (November 2023--November 2026). PhD funded by Inria. [Low-resource machine translation with large language models](https://theses.fr/s385226). Co-supervised with Benoît Sagot.
 - [**Lydia Nishimwe**](https://lydianishimwe.info) (October 2021--June 2025). PR[AI]RIE-funded PhD. [Robust Neural Machine Translation](https://theses.fr/2025SORUS369). Co-supervised with Benoît Sagot.
 - [**Matthieu Futeral-Peter**](https://mfuteral.github.io) (October 2021--December 2025). PhD funded by Inria
