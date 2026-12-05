@@ -13,7 +13,7 @@ at the LIMSI laboratory (now LISN) and MT for low-resource languages in my post-
 
 🗣️This is how you pronounce my name: [ˈɹeɪtʃəl ˈbɔːdn̩]
 
-⚠ For internships, research visits and PhD opportunities, please visit [this page](https://rbawden.github.io/internships) for information.
+⚠ For internships, research visits and PhD opportunities, please visit [this page](https://rbawden.github.io/hiring) for information.
 
 <hr>
 
